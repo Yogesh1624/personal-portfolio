@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home"><i class="fas fa-house-user"></i> Home</a></li>
+        <li><a href="#about"><i class="fas fa-user"></i> About Me</a></li>
+        <li><a href="#projects"><i class="fas fa-laptop-code"></i> Projects</a></li>
+        <li><a href="#resume"><i class="fas fa-file-alt"></i> Resume</a></li>
+        <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="animate">
+    <h1>Hello, I'm YOGESH P</h1>
+    <p>A passionate <strong>Front-End Developer</strong> who turns ideas into interactive digital experiences.</p>
+    <p>I love crafting clean, responsive, and accessible websites using modern tools and technologies.</p>
+    <p>Let’s build something amazing together!</p>
+    <a href="#contact" class="cta-button"><i class="fas fa-paper-plane"></i> Hire Me</a>
+  </section>
+
+  <section id="about" class="animate">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="yogu.jpeg" alt="My Photo" class="about-image" />
+      <div class="about-text">
+        <p>I'm a detail-oriented web developer with a strong foundation in HTML, CSS, and JavaScript.</p>
+        <p>I enjoy solving problems and making user-friendly, performance-optimized websites and web apps.</p>
+        <div class="about-boxes">
+          <div class="box">
+            <h3><i class="fas fa-tools"></i> Skills</h3>
+            <ul>
+              <li>HTML, CSS, JavaScript</li>
+              <li>Git, GitHub, VS Code</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+            <p>M.Sc Computer Science<br/>KG College of Arts and Science</p>
+          </div>
+          <div class="box">
+            <h3><i class="fas fa-laptop-code"></i> Tools I Use</h3>
+            <p>Eclipse, Chrome DevTools, GitHub, MS Excel</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="animate">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3><i class="fas fa-laptop-code"></i> Responsive Portfolio Website</h3>
+        <p>A fully responsive personal portfolio built with HTML, CSS, and JavaScript. It includes animations, section navigation, and mobile responsiveness.</p>
+      </div>
+      <div class="project-card">
+        <h3><i class="fas fa-desktop"></i>Voyage Tourist Website</h3>
+        <p>Designed and developed a modern website with HTML and CSS to knowing the adventerous spots around the country.</p>
+      </div>
+      <div class="project-card">
+        <h3><i class="fas fa-shopping-cart"></i>  A  Web Application For Customized Culinary  Experiences</h3>
+        <p>  A personalized web app that tailors recipes, meal plans, and cooking experiences
+ to your dietary needs, tastes, and skill level.</p>
+      </div>
+      <div class="project-card">
+        <h3><i class="fas fa-mobile-alt">Live Website</i></h3>
+        <p>A live website with different layouts and publish in the cloud.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="animate">
+    <h2>Resume</h2>
+    <a href="Yogesh Resume.pdf" download class="resume-button"><i class="fas fa-download"></i> Download My Resume</a>
+  </section>
+
+  <section id="contact" class="animate">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="👤 Your Name" required />
+      <input type="email" id="email" placeholder="✉️ Your Email" required />
+      <textarea id="message" placeholder="💬 Your Message" required></textarea>
+      <button type="submit"><i class="fas fa-paper-plane"></i> Send</button>
+      <p id="formMessage" class="form-message"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
